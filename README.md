@@ -1,6 +1,6 @@
 # Carnet de bord
 Projet : Mon carnet Git
-Une journée ordinaire, avec un prof extraordinaire…
+Cristiano Ronaldo GOAT
 
 Je m'appelle Matteo 
 J'ai 19 ans 
