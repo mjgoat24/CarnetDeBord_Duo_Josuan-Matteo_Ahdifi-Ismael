@@ -1,6 +1,6 @@
 # Carnet de bord
 Projet : Mon carnet Git
-Une journée ordinaire, avec un prof extraordinaire…
+J'aimes les pates
 
 Je m'appelle Matteo 
 J'ai 19 ans 
