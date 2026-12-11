@@ -1,6 +1,6 @@
 # Carnet de bord
 Projet : Mon carnet Git
-Cristiano Ronaldo GOAT
+tchki brr
 
 Je m'appelle Matteo 
 J'ai 19 ans 
